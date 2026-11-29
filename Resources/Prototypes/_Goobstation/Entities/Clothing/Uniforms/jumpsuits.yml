@@ -503,7 +503,7 @@
     sprite: _ShitChap/Clothing/Uniforms/monk.rsi
   - type: Clothing
     sprite: _ShitChap/Clothing/Uniforms/monk.rsi
-    
+
 #casual
 - type: entity
   parent: ClothingUniformBase
@@ -527,3 +527,26 @@
     sprite: _Goobstation/Clothing/Uniforms/Jumpsuit/Civilian/hawaifire.rsi
   - type: Clothing
     sprite: _Goobstation/Clothing/Uniforms/Jumpsuit/Civilian/hawaifire.rsi
+
+#Tracksuits
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformTracksuitBlack
+  name: black tracksuit
+  description: An iconic black tracksuit, you are not sure if it's genuine or counterfeit.
+  components:
+  - type: Sprite
+    sprite: _Goobstation/Clothing/Uniforms/Other/black_tracksuit.rsi
+  - type: Clothing
+    sprite: _Goobstation/Clothing/Uniforms/Other/black_tracksuit.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformTracksuitBlue
+  name: blue tracksuit
+  description: An iconic blue tracksuit, as perfect for sports as it is for racket.
+  components:
+  - type: Sprite
+    sprite: _Goobstation/Clothing/Uniforms/Other/blue_tracksuit.rsi
+  - type: Clothing
+    sprite: _Goobstation/Clothing/Uniforms/Other/blue_tracksuit.rsi

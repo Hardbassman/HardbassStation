@@ -164,3 +164,15 @@
     sprite: _Goobstation/Clothing/OuterClothing/Coats/centcom_ike.rsi
   - type: Clothing
     sprite: _Goobstation/Clothing/OuterClothing/Coats/centcom_ike.rsi
+
+#sports jacket
+- type: entity
+  parent: ClothingOuterStorageBase
+  id: ClothingOuterSportsJacket
+  name: sports jacket
+  description: A dark blue fleece sports jacket with popped collar.
+  components:
+  - type: Sprite
+    sprite: _Goobstation/Clothing/OuterClothing/Coats/sportsjacket.rsi
+  - type: Clothing
+    sprite: _Goobstation/Clothing/OuterClothing/Coats/sportsjacket.rsi
